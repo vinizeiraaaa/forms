@@ -1,0 +1,23 @@
+{
+  "name": "myrocketforms/my-rocket-forms",
+  "description": "Advanced WordPress form builder",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "autoload": {
+    "psr-4": {
+      "MyRocketForms\\": "includes/"
+    }
+  },
+  "require": {
+    "php": ">=7.4"
+  },
+  "require-dev": {
+    "pestphp/pest": "^2.0",
+    "phpstan/phpstan": "^1.10"
+  },
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  }
+}

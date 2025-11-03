@@ -1,0 +1,11 @@
+node_modules/
+vendor/
+build/
+dist/
+*.log
+.DS_Store
+.env
+.vscode/
+.idea/
+composer.lock
+package-lock.json
